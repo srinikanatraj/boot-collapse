@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Collapse Project</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+  <!-- JS Required -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-4">
+
+  <h2 class="text-center mb-4">📂 Bootstrap Collapse Project</h2>
+
+  <!-- 1. Basic Collapse (Button) -->
+  <h4>1. Basic Collapse (Button)</h4>
+  <button class="btn btn-primary mb-2" data-toggle="collapse" data-target="#demo1">
+    Toggle Content
+  </button>
+  <div id="demo1" class="collapse">
+    <div class="card card-body">
+      This content is hidden and shown using button.
+    </div>
+  </div>
+
+  <!-- 2. Collapse using Link -->
+  <h4 class="mt-4">2. Collapse (Link Trigger)</h4>
+  <a href="#demo2" data-toggle="collapse" class="btn btn-success mb-2">
+    Click Link
+  </a>
+  <div id="demo2" class="collapse">
+    <div class="card card-body">
+      This works using anchor link.
+    </div>
+  </div>
+
+  <!-- 3. Default Open -->
+  <h4 class="mt-4">3. Default Open</h4>
+  <button class="btn btn-warning mb-2" data-toggle="collapse" data-target="#demo3">
+    Toggle Default
+  </button>
+  <div id="demo3" class="collapse show">
+    <div class="card card-body">
+      This content is visible by default using "show".
+    </div>
+  </div>
+
+  <!-- 4. Multiple Collapse -->
+  <h4 class="mt-4">4. Multiple Collapse Targets</h4>
+  <button class="btn btn-info mb-2" data-toggle="collapse" data-target=".multi">
+    Toggle Multiple
+  </button>
+  <div class="collapse multi">
+    <div class="card card-body">First Box</div>
+  </div>
+  <div class="collapse multi mt-2">
+    <div class="card card-body">Second Box</div>
+  </div>
+
+  <!-- 5. Accordion -->
+  <h4 class="mt-4">5. Accordion Example</h4>
+  <div id="accordion">
+
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseOne">
+          Section 1
+        </a>
+      </div>
+      <div id="collapseOne" class="collapse show" data-parent="#accordion">
+        <div class="card-body">
+          Content for section 1
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+          Section 2
+        </a>
+      </div>
+      <div id="collapseTwo" class="collapse" data-parent="#accordion">
+        <div class="card-body">
+          Content for section 2
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+          Section 3
+        </a>
+      </div>
+      <div id="collapseThree" class="collapse" data-parent="#accordion">
+        <div class="card-body">
+          Content for section 3
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
